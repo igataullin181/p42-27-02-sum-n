@@ -6,7 +6,7 @@ class Program
     static int Sum(int n)
     {
         // TODO: напишите решение здесь
-        return 0;
+        return n * (n + 1) / 2;
     }
 
     static void Main()
